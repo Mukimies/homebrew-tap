@@ -15,8 +15,8 @@
 # `brew fetch --cask` (download + checksum) and `brew audit --cask` passed for 0.1.0-beta.2 on Homebrew 7.0.13;
 # `brew install` has never been run against this file.
 cask "eq-ape" do
-  version "0.1.0-beta.3"
-  sha256 "9630423a5b1de50b76fe584a331b9a2deb6a98059bf15108383ec87b39821413"
+  version "0.1.0-beta.4"
+  sha256 "3eff8894b6b75ea19e454cc8db1388e597ac80d9b9c70c4907bb2610ba997f5f"
 
   url "https://github.com/Mukimies/eq-ape/releases/download/v#{version}/EQ-Ape-#{version}.dmg"
   name "EQ Ape"
